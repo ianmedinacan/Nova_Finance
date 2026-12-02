@@ -1,0 +1,20 @@
+# Credenciales: NUNCA subir
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Datos locales del bot
+data/
+reports/
+
+# Base de datos y archivos temporales
+*.db
+*.db-wal
+*.db-shm
+*.tmp
+.DS_Store

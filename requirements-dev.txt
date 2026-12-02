@@ -1,0 +1,3 @@
+# Para correr las pruebas: python -m pip install -r requirements-dev.txt && python tests/run_all.py
+-r requirements-server.txt
+pillow>=10.0

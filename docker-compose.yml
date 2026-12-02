@@ -1,0 +1,22 @@
+services:
+  nova:
+    build: .
+    container_name: nova
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      - RUNNING_ON_SERVER=true
+      - TZ=${TZ:-America/Mexico_City}
+    volumes:
+      - ./data:/app/data
+      - ./reports:/app/reports
+    # Puerto de la API para el orbe de tu PC. Por seguridad solo escucha en
+    # la red privada de Tailscale; cambia la IP por la de tu servidor en
+    # Tailscale (tailscale ip -4). Si no usarás el orbe conectado, bórralo.
+    ports:
+      - "${API_PUBLISH_IP:-127.0.0.1}:8787:8787"
+    logging:
+      driver: json-file
+      options:
+        max-size: "5m"
+        max-file: "3"

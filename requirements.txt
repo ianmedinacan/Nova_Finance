@@ -1,0 +1,14 @@
+# Nova para tu PC (el orbe)
+#   python -m pip install -r requirements.txt
+customtkinter>=5.2.2        # ventana del orbe y chat
+anthropic>=0.40.0           # Claude
+feedparser>=6.0.11          # noticias (RSS)
+requests>=2.32.3
+python-dotenv>=1.0.1        # lee el .env
+pyttsx3>=2.98               # voz para recordatorios (voces de Windows)
+yfinance>=0.2.54            # calendario, dividendos y respaldo de precios
+matplotlib>=3.9             # /grafica
+pypdf>=4.0                  # estados de cuenta con contraseña
+openpyxl>=3.1               # estados de cuenta en Excel
+numpy>=1.26
+scipy>=1.11

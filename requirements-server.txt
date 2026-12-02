@@ -1,0 +1,12 @@
+# Nova en el servidor (sin ventana ni voz)
+anthropic>=0.40.0
+feedparser>=6.0.11
+requests>=2.32.3
+python-dotenv>=1.0.1
+yfinance>=0.2.54
+matplotlib>=3.9
+pypdf>=4.0
+openpyxl>=3.1
+numpy>=1.26
+scipy>=1.11
+duckdb>=1.4.1,<1.6         # copia diaria a MotherDuck (versiones que acepta MotherDuck)

@@ -1,0 +1,13 @@
+.venv
+venv
+__pycache__
+*.pyc
+.env
+data
+reports
+code_to_watch
+ui
+main.py
+Iniciar_Asistente.vbs
+docs
+tests
